@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Register - CoCIS Endowment Fund</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <div class="logo">
+                <img src="images/cocis-logo.jpg" alt="CoCIS Logo" class="logo-img">
+                <h1>CoCIS Endowment Fund</h1>
+            </div>
+            <nav>
+                <ul class="nav-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="projects.html">Projects</a></li>
+                    <li><a href="register.html" class="btn active">Register</a></li>
+                </ul>
+                <div class="hamburger">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="page-header">
+            <div class="container">
+                <h1>Get Involved</h1>
+                <p>Join us in supporting the future of technology education</p>
+            </div>
+        </section>
+
+        <section class="register-section">
+            <div class="container">
+                <div class="form-container">
+                    <h2>Registration Form</h2>
+                    <p>Please fill out the form below to register as a donor, volunteer, or partner.</p>
+                    
+                    <form id="registrationForm" class="registration-form">
+                        <div class="form-group">
+                            <label for="fullName">Full Name <span class="required">*</span></label>
+                            <input type="text" id="fullName" name="fullName" class="form-control" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="email">Email Address <span class="required">*</span></label>
+                            <input type="email" id="email" name="email" class="form-control" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="phone">Phone Number <span class="required">*</span></label>
+                            <input type="tel" id="phone" name="phone" class="form-control" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="category">I am a <span class="required">*</span></label>
+                            <select id="category" name="category" class="form-control" required>
+                                <option value="">Select category</option>
+                                <option value="alumni">Alumni</option>
+                                <option value="donor">Donor</option>
+                                <option value="volunteer">Volunteer</option>
+                                <option value="corporate">Corporate Partner</option>
+                                <option value="other">Other</option>
+                            </select>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="organization">Organization (if applicable)</label>
+                            <input type="text" id="organization" name="organization" class="form-control">
+                        </div>
+
+                        <div class="form-group">
+                            <label for="message">How would you like to contribute? <span class="required">*</span></label>
+                            <textarea id="message" name="message" class="form-control" rows="5" required></textarea>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="donation">I would like to make a donation (optional)</label>
+                            <div class="donation-amounts">
+                                <button type="button" class="amount-btn" data-amount="100000">100,000 UGX</button>
+                                <button type="button" class="amount-btn" data-amount="250000">250,000 UGX</button>
+                                <button type="button" class="amount-btn" data-amount="500000">500,000 UGX</button>
+                                <button type="button" class="amount-btn" id="customAmountBtn">Custom Amount</button>
+                            </div>
+                            <div id="customAmountContainer" style="display: none; margin-top: 10px;">
+                                <input type="number" id="customAmount" name="customAmount" class="form-control" placeholder="Enter amount in UGX">
+                            </div>
+                        </div>
+
+                        <div class="form-group">
+                            <div class="checkbox-group">
+                                <input type="checkbox" id="newsletter" name="newsletter" checked>
+                                <label for="newsletter">I would like to receive updates about CoCIS Endowment Fund</label>
+                            </div>
+                        </div>
+
+                        <div class="form-group">
+                            <button type="submit" class="btn btn-primary btn-block">Submit Registration</button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </section>
+
+        <section class="contact-info">
+            <div class="container">
+                <div class="info-grid">
+                    <div class="info-item">
+                        <i class="fas fa-envelope"></i>
+                        <h3>Email Us</h3>
+                        <p>cocis.endowment@mak.ac.ug</p>
+                    </div>
+                    <div class="info-item">
+                        <i class="fas fa-phone"></i>
+                        <h3>Call Us</h3>
+                        <p>+256 414 123 456</p>
+                    </div>
+                    <div class="info-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <h3>Visit Us</h3>
+                        <p>College of Computing & Information Sciences, Makerere University, Kampala, Uganda</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Contact Us</h3>
+                    <p><i class="fas fa-envelope"></i> cocis.endowment@mak.ac.ug</p>
+                    <p><i class="fas fa-phone"></i> +256 414 123 456</p>
+                </div>
+                <div class="footer-section">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="projects.html">Our Projects</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 CoCIS Endowment Fund. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
